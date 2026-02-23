@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+        /* Vibrant playful color scheme - light mode */
+        --background: 0.99 0 0;
+        --foreground: 0.15 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0 0;
+        /* Bold electric blue primary */
+        --primary: 0.55 0.25 250;
+        --primary-foreground: 0.99 0 0;
+        /* Soft neutral secondary */
+        --secondary: 0.96 0.01 260;
+        --secondary-foreground: 0.15 0 0;
+        /* Muted backgrounds */
+        --muted: 0.97 0.005 260;
+        --muted-foreground: 0.50 0.01 260;
+        /* Vibrant accent - electric purple */
+        --accent: 0.60 0.22 300;
+        --accent-foreground: 0.99 0 0;
+        /* Destructive red */
+        --destructive: 0.55 0.24 25;
+        --destructive-foreground: 0.99 0 0;
+        /* Borders and inputs */
+        --border: 0.90 0.01 260;
+        --input: 0.90 0.01 260;
+        --ring: 0.55 0.25 250;
+        /* Chart colors */
+        --chart-1: 0.65 0.22 250;
+        --chart-2: 0.60 0.20 180;
+        --chart-3: 0.70 0.18 300;
+        --chart-4: 0.55 0.25 30;
+        --chart-5: 0.60 0.22 330;
+    }
+
+    .dark {
+        /* Dark mode - deep blacks with vibrant accents */
+        --background: 0.10 0 0;
+        --foreground: 0.98 0 0;
+        --card: 0.15 0 0;
+        --card-foreground: 0.98 0 0;
+        --popover: 0.12 0 0;
+        --popover-foreground: 0.98 0 0;
+        /* Bright electric blue primary for dark mode */
+        --primary: 0.65 0.28 250;
+        --primary-foreground: 0.10 0 0;
+        /* Dark secondary */
+        --secondary: 0.20 0.01 260;
+        --secondary-foreground: 0.98 0 0;
+        /* Dark muted */
+        --muted: 0.22 0.01 260;
+        --muted-foreground: 0.65 0.01 260;
+        /* Vibrant purple accent */
+        --accent: 0.65 0.25 290;
+        --accent-foreground: 0.98 0 0;
+        /* Destructive */
+        --destructive: 0.60 0.26 25;
+        --destructive-foreground: 0.10 0 0;
+        /* Borders */
+        --border: 0.25 0.01 260;
+        --input: 0.25 0.01 260;
+        --ring: 0.65 0.28 250;
+        /* Chart colors for dark */
+        --chart-1: 0.70 0.25 250;
+        --chart-2: 0.65 0.22 180;
+        --chart-3: 0.75 0.20 300;
+        --chart-4: 0.60 0.28 30;
+        --chart-5: 0.65 0.25 330;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}

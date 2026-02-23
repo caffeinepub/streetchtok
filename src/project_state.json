@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website for an app called StreetchTok with a fake download button that triggers a screamer (loud scream sound and scary image)",
+  "architectural_notes": [
+    "Website is a screamer prank - fake download triggers audio and image jumpscare"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-landing-page-for-the-streetchtok-app-with-branding-and-app-description",
+      "title": "Create a landing page for the StreetchTok app with branding and app description",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-prominent-download-button-labeled-download-to-the-landing-page",
+      "title": "Add a prominent download button labeled 'Download' to the landing page",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-download-button-is-clicked-play-a-loud-scream-sound-effect",
+      "title": "When the download button is clicked, play a loud scream sound effect",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-download-button-is-clicked-display-a-scary-picture-on-the-screen",
+      "title": "When the download button is clicked, display a scary picture on the screen",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-creative-visual-theme-with-a-distinct-style-and-enforce-it-consistently-across-the-landing-page-using-bold-colors-and-modern-typography-that-suits-a-playful-prank-app-aesthetic",
+      "title": "Apply a creative visual theme with a distinct style and enforce it consistently across the landing page, using bold colors and modern typography that suits a playful prank app aesthetic",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-download-button-is-clicked-play-the-video-provided-by-the-user-instead-of-the-scream-sound-effect-and-scary-image",
+      "title": "When the download button is clicked, play the video provided by the user instead of the scream sound effect and scary image",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create website landing page for StreetchTok app",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add download button that plays loud scream and shows scary picture on click",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Play video when download button is pressed (replacing scream/image)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "StreetchTok",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

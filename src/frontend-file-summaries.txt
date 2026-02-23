@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Main landing page component for StreetchTok with hero section, features, CTA, and video playback functionality that displays a user-provided video in a modal overlay when the download button is clicked.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring vibrant electric blue and purple accent colors for a playful, modern aesthetic suitable for a street culture app.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom border radius scales, enhanced shadows, and Inter font family for a polished, contemporary design system."
+}

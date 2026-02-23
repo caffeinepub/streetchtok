@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend canister entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report documenting that the download button triggers user-provided video playback instead of scream sound/scary image, implemented in App.tsx with high confidence.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of three frontend files describing the main App component with video modal, OKLCH color system styling, and Tailwind configuration.",
+  "frontend/index.css": "Tailwind CSS base styles defining CSS custom properties for light and dark themes using OKLCH color space with neutral grayscale values.",
+  "frontend/index.html": "HTML entry point for StreetchTok app with root div and module script loading main.tsx.",
+  "frontend/src/App.tsx": "Main React component for StreetchTok landing page featuring hero section, features list, and video modal that plays user-provided video when download button is clicked.",
+  "frontend/src/hooks/useActor.ts": "React hook managing authenticated/anonymous backend actor creation using Internet Identity, with automatic query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle.",
+  "frontend/src/index.css": "Tailwind CSS configuration with OKLCH color system featuring vibrant electric blue and purple accents for light/dark modes with playful street culture aesthetic.",
+  "frontend/src/main.tsx": "React application entry point setting up QueryClient, InternetIdentityProvider, and rendering the root App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending default theme with OKLCH color variables, Inter font, custom border radius scales, enhanced shadows, and accordion animations.",
+  "project_state.json": "Project state file for StreetchTok, a prank website with a fake download button that triggers a video jumpscare (previously scream sound and scary image). Tracks 6 implemented features and 3 pending feature requests."
+}

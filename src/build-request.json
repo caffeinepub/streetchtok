@@ -1,0 +1,41 @@
+{
+  "kind": "build_request",
+  "title": "Replace scream sound and scary image with video playback on download button click",
+  "projectName": "StreetchTok",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "When the download button is clicked, play the video provided by the user instead of the scream sound effect and scary image",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "play this video when the download button is pressed"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The download button click triggers video playback",
+        "The scream sound effect is no longer played",
+        "The scary image overlay is no longer displayed",
+        "The video plays in a visually appropriate container or overlay",
+        "The video is the user-provided video file"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use the user-provided video file as the source",
+    "Remove or replace the existing scream audio and scary image functionality"
+  ],
+  "nonGoals": [
+    "Adding video upload functionality",
+    "Creating multiple video options",
+    "Adding video controls or settings"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
